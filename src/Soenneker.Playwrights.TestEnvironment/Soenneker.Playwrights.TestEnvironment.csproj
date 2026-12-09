@@ -43,11 +43,11 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Playwrights.Installation" Version="11.0.291" />
+        <PackageReference Include="Soenneker.Playwrights.Installation" Version="11.0.293" />
         <PackageReference Include="Soenneker.Playwrights.Session" Version="11.0.38" />
-        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.115" />
-        <PackageReference Include="Soenneker.Utils.Dotnet" Version="11.0.2726" />
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2188" />
+        <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.117" />
+        <PackageReference Include="Soenneker.Utils.Dotnet" Version="11.0.2730" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2189" />
         <PackageReference Include="Soenneker.Utils.Network" Version="11.0.1253" />
     </ItemGroup>
     <ItemGroup>
