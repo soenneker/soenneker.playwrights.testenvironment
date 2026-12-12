@@ -47,7 +47,7 @@
         <PackageReference Include="Soenneker.Playwrights.Session" Version="11.0.39" />
         <PackageReference Include="Soenneker.Utils.Delay" Version="11.0.118" />
         <PackageReference Include="Soenneker.Utils.Dotnet" Version="11.0.2739" />
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2199" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2200" />
         <PackageReference Include="Soenneker.Utils.Network" Version="11.0.1254" />
     </ItemGroup>
     <ItemGroup>
