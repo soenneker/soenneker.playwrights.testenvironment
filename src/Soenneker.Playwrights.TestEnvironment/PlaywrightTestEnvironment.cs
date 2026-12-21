@@ -69,9 +69,6 @@ public class PlaywrightTestEnvironment : IPlaywrightTestEnvironment
         bool reuseBrowserContextAcrossSessions = sessionOptions?.ReuseBrowserContextAcrossSessions ?? _options.ReuseBrowserContextAcrossSessions;
 
         if (reusePageAcrossSessions)
-            reuseBrowserContextAcrossSessions = true;
-
-        if (reusePageAcrossSessions)
         {
             IBrowserContext sharedContext = await GetOrCreateSharedContext(cancellationToken).NoSync();
 
@@ -240,7 +237,7 @@ public class PlaywrightTestEnvironment : IPlaywrightTestEnvironment
 
     private void CaptureProjectOutput(string line, bool isError)
     {
-        if (line.IsNullOrWhiteSpace())
+        if (!_logger.IsEnabled(isError ? LogLevel.Warning : LogLevel.Information) || line.IsNullOrWhiteSpace())
             return;
 
         string prefix = _options.ApplicationName.ToLowerInvariantFast().Replace(' ', '-');
